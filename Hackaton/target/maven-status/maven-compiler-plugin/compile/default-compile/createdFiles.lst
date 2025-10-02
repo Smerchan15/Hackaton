@@ -1,0 +1,12 @@
+com\mycompany\hackaton\app\main.class
+com\mycompany\hackaton\controllers\TaskController.class
+com\mycompany\hackaton\services\TaskService.class
+com\mycompany\hackaton\ui\MainWindow.class
+com\mycompany\hackaton\utils\TestGson.class
+com\mycompany\hackaton\controllers\LoginController.class
+com\mycompany\hackaton\services\AuthService.class
+com\mycompany\hackaton\threads\TaskSyncThread.class
+com\mycompany\hackaton\ui\LoginFrame.class
+com\mycompany\hackaton\exceptions\AuthException.class
+com\mycompany\hackaton\models\Task.class
+com\mycompany\hackaton\api\ApiServer.class

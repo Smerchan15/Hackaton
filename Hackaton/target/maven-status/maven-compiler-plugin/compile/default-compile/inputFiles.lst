@@ -1,0 +1,12 @@
+C:\Users\salas\Documents\NetBeansProjects\Hackaton\src\main\java\com\mycompany\hackaton\api\ApiServer.java
+C:\Users\salas\Documents\NetBeansProjects\Hackaton\src\main\java\com\mycompany\hackaton\app\main.java
+C:\Users\salas\Documents\NetBeansProjects\Hackaton\src\main\java\com\mycompany\hackaton\controllers\LoginController.java
+C:\Users\salas\Documents\NetBeansProjects\Hackaton\src\main\java\com\mycompany\hackaton\controllers\TaskController.java
+C:\Users\salas\Documents\NetBeansProjects\Hackaton\src\main\java\com\mycompany\hackaton\exceptions\AuthException.java
+C:\Users\salas\Documents\NetBeansProjects\Hackaton\src\main\java\com\mycompany\hackaton\models\Task.java
+C:\Users\salas\Documents\NetBeansProjects\Hackaton\src\main\java\com\mycompany\hackaton\services\AuthService.java
+C:\Users\salas\Documents\NetBeansProjects\Hackaton\src\main\java\com\mycompany\hackaton\services\TaskService.java
+C:\Users\salas\Documents\NetBeansProjects\Hackaton\src\main\java\com\mycompany\hackaton\threads\TaskSyncThread.java
+C:\Users\salas\Documents\NetBeansProjects\Hackaton\src\main\java\com\mycompany\hackaton\ui\LoginFrame.java
+C:\Users\salas\Documents\NetBeansProjects\Hackaton\src\main\java\com\mycompany\hackaton\ui\MainWindow.java
+C:\Users\salas\Documents\NetBeansProjects\Hackaton\src\main\java\com\mycompany\hackaton\utils\TestGson.java
